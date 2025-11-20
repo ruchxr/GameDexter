@@ -1,0 +1,339 @@
+nav{
+    height: 70px;
+    background-color: rgb(33, 32, 32);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 0px 5px 0px;
+    border-bottom-color: 1px solid #ff6600;
+    box-shadow: 0px 0px 10px 0px #ff6600;
+
+    .header-container{
+        height: 100%;
+        width: 70%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .row{
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .col-5{
+                .row{
+                    display: flex;
+                    align-items: center;
+
+                    h4{
+                        margin: 0px;
+                        color: #ff6600;
+                    }
+
+                    p{
+                        margin: 0px;
+                        color: gray;
+                    }
+
+                    .room-info-container{
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        gap: 5px;
+
+                        .partition{
+                            width: 3px;
+                            height: 3px;
+                            background-color: gray;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+            }
+
+            .col-6{
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+                height: 100%;
+
+                .online-badge{
+                    width: 100%;
+                    height: 100%;
+                    display: flex;
+                    justify-content: flex-end;
+
+                    .badge{
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 10px;
+                        background-color: #542203;
+                        width: 20%;
+                        border-radius: 50px;
+                        padding: 3;
+                        height: 90%;
+                        border: 1px solid #ff6600;
+    
+                        p{
+                            margin: 0px;
+                            font-size: 13px;
+                            font-weight: 400;
+                            color: #ff6600;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.main-container{
+    width: 100%;
+    padding: 0px 150px 0px 150px;
+    height: 81vh;
+
+    .member-container{
+        width: 100%;
+        padding: 20px;
+        background-color: rgb(30, 29, 29);
+        height: 100%;
+
+        .member-header{
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            
+            p{
+                color: white;
+                margin: 0px;
+                font-size: 17px;
+                font-weight: bold;
+
+                span{
+                    color: #ff6600;
+                }
+            }
+        }
+
+        .member-content-container{
+            width: 100%;
+            background-color: rgb(30, 29, 29);
+            margin-top: 30px;
+
+            .card{
+                background-color: rgb(30, 29, 29);
+                border: none;
+                display: flex;
+                flex-direction: row;
+                gap: 20px;
+                align-items: center;
+                margin: 40px 0px 20px 0px;
+
+                .image-container{
+                    height: 40px;
+                    width: 40px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    .temp-container{
+                        height: 100%;
+                        width: 100%;
+                        background-color: #ff6600;
+                        border-radius: 50%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        .inner-circle{
+                            height: 90%;
+                            width: 90%;
+                            border-radius: 50%;
+                            background-color: #542203;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+
+                            p{
+                                color: #ff6600;
+                                font-size: 16px;
+                            }
+                        }
+                    }
+
+                    .condition-image{
+                        width: 100%;
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        img{
+                            height: 100%;
+                            width: 90%;
+                            border-radius: 50%;
+                        }
+                    }
+                }
+
+                p{
+                    margin: 0px;
+                    color: white;
+                    font-size: 14px;
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+
+    .chat-container{
+        height: 100%;
+    }
+
+    .message-container{
+        background-color: rgb(30, 29, 29);
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .inner-msg-container{
+            margin: 20px 0px 20px 0px;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-top: 1px solid rgb(50, 50, 50);
+            border-bottom: 1px solid rgb(50, 50, 50);
+
+            input{
+                height: 100%;
+                width: 100%;
+                background-color: rgb(18, 17, 17);
+                border: 1px solid rgb(50, 50, 50);
+                padding: 1px 0px 1px 10px;
+            }
+
+            input:focus{
+                border: 1px solid #ff6600;
+                color: white;
+            }
+
+            button{
+                height: 100%;
+                width: 100%;
+                background-color: #ff6600;
+                border-radius: 2px;
+                border: 1px solid #ff6600;
+            }
+        }
+    }
+}
+
+.chat-container {
+    padding: 10px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 73.5vh !important;
+    overflow-y: scroll;
+}
+
+.chat-container::-webkit-scrollbar{
+    width: 8px;
+}
+
+.chat-container::-webkit-scrollbar-track{
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+    background: #ff6600;
+    border-radius: 10px;
+    transition: background 0.2s ease-in-out;
+}
+
+.chat-container::-webkit-scrollbar-thumb:hover {
+background: #ff6600;
+}
+
+.messages-wrapper {
+    margin-bottom: 12px;
+    max-width: 70%;
+    width: 100%;
+  }
+  
+  .messages-wrapper.me {
+    margin-left: auto;
+    text-align: right;
+  }
+  
+  .messages-wrapper.other {
+    text-align: left;
+  }
+
+  p{
+    margin: 0px;
+  }
+
+  .message-bubble.own{
+    background-color: #ff6600;
+  }
+  
+  /* Username above bubble */
+  .message-username {
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    color: #ff9854; /* orange highlight */
+    opacity: 0.9;
+  }
+  
+  /* Bubble */
+  .message-bubble {
+    padding: 10px 14px;
+    background: #222;
+    color: white;
+    border-radius: 12px;
+    display: inline-block;
+    max-width: 100%;
+  }
+  
+  
+.message-input-area {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-top: 1px solid #444;
+
+    input {
+        flex: 1;
+        height: 40px;
+        border-radius: 8px;
+        padding-left: 12px;
+        border: none;
+        background: #1e1e1e;
+        color: white;
+        outline: none;
+    }
+
+    button {
+        margin-left: 12px;
+        height: 40px;
+        width: 40px;
+        border-radius: 8px;
+        border: none;
+        background: #ff6600;
+        color: white;
+        cursor: pointer;
+    }
+}

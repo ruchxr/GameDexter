@@ -1,0 +1,169 @@
+[
+    {
+        "name": "Apex Legends",
+        "game_type": "Multiplayer",
+        "genre": "Battle Royale, FPS, Shooter",
+        "max_players": 60,
+        "developer": "Respawn Entertainment",
+        "release_year": 2019,
+        "description": "A squad-based battle royale where legends with unique abilities fight for survival.",
+        "image_path": "https://www.exitlag.com/blog/wp-content/uploads/2024/09/ExitLag-Apex-Legends-Pick-Rates-The-Most-Popular-Legends-in-2024.webp",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX",
+            "Switch"
+        ]
+    },
+    {
+        "name": "Fortnite",
+        "game_type": "Multiplayer",
+        "genre": "Battle Royale, FPS, Shooter, Sandbox",
+        "max_players": 100,
+        "developer": "Epic Games",
+        "release_year": 2017,
+        "description": "A creative, fast-paced shooter featuring battle royale gameplay and player-made worlds.",
+        "image_path": "https://cdn2.unrealengine.com/the-future-of-fortnite-is-here-1920x1080-fd281a65c8ef.jpg",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX",
+            "Switch",
+            "Mobile"
+        ]
+    },
+    {
+        "name": "Valorant",
+        "game_type": "Multiplayer",
+        "genre": "Tactical Shooter FPS",
+        "max_players": 10,
+        "developer": "Riot Games",
+        "release_year": 2020,
+        "description": "A 5v5 character-based tactical shooter blending precision gunplay with unique agent abilities.",
+        "image_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-y4i0UypuZbQnNAGTKpGd3CObEinFNu1rzg&s",
+        "platforms": [
+            "PC"
+        ]
+    },
+    {
+        "name": "It Takes Two",
+        "game_type": "Co-op",
+        "genre": "Adventure, Puzzle",
+        "max_players": 2,
+        "developer": "Hazelight Studios",
+        "release_year": 2021,
+        "description": "A co-op adventure that requires two players to work together through emotional storytelling and creative mechanics.",
+        "image_path": "https://cdn1.epicgames.com/offer/8ae7b3c0f490471b967ce26cc2f6e0e6/EGS_ItTakesTwo_Hazelight_S1_2560x1440-3ca0f21dd4d9ce4416e2d8e2a2178906_2560x1440-3ca0f21dd4d9ce4416e2d8e2a2178906",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX",
+            "Switch"
+        ]
+    },
+    {
+        "name": "Phasmophobia",
+        "game_type": "Co-op",
+        "genre": "Horror, Investigation",
+        "max_players": 4,
+        "developer": "Kinetic Games",
+        "release_year": 2020,
+        "description": "A paranormal investigation co-op game where players use ghost-hunting tools to identify spirits haunting different locations.",
+        "image_path": "https://www.fangoria.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2025/06/Phasmophobia-e1749042500980.png.webp",
+        "platforms": [
+            "PC"
+        ]
+    },
+    {
+        "name": "Rocket League",
+        "game_type": "Multiplayer",
+        "genre": "Sports, Action, Arcade",
+        "max_players": 8,
+        "developer": "Psyonix",
+        "release_year": 2015,
+        "description": "High-octane soccer meets rocket-powered cars in this physics-driven competitive sports game.",
+        "image_path": "https://img-eshop.cdn.nintendo.net/i/af3ff55d9cede76426ab6dbdc89dae90cd799c1f8715ae218a43db7bd1ef277f.jpg",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX",
+            "Switch"
+        ]
+    },
+    {
+        "name": "Destiny 2",
+        "game_type": "Co-op",
+        "genre": "MMO, Shooter",
+        "max_players": 6,
+        "developer": "Bungie",
+        "release_year": 2017,
+        "description": "An online-only FPS that blends cooperative and competitive play in a rich sci-fi universe.",
+        "image_path": "https://static0.pocketlintimages.com/wordpress/wp-content/uploads/140663-games-news-feature-destiny-2-release-date-screens-formats-and-everything-you-need-to-know-image1-4uni6xbfbl.jpg?w=1600&h=900&fit=crop",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX"
+        ]
+    },
+    {
+        "name": "Among Us",
+        "game_type": "Multiplayer",
+        "genre": "Party, Deduction, Arcade",
+        "max_players": 15,
+        "developer": "Innersloth",
+        "release_year": 2018,
+        "description": "A party game of teamwork and betrayal where players work together to complete tasks - unless one of them is an imposter.",
+        "image_path": "https://media.wired.com/photos/620581d7c228dc232641feaa/3:2/w_2560%2Cc_limit/Games-Innersloth-Among-Us-Key-Art.jpg",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX",
+            "Switch",
+            "Mobile"
+        ]
+    },
+    {
+        "name": "Sea of Thieves",
+        "game_type": "Co-op",
+        "genre": "Adventure, Action",
+        "max_players": 4,
+        "developer": "Rare",
+        "release_year": 2018,
+        "description": "A shared-world pirate adventure game with sailing, exploration, and treasure hunting with friends.",
+        "image_path": "https://upload.wikimedia.org/wikipedia/en/7/77/Sea_of_thieves_cover_art.jpg",
+        "platforms": [
+            "PC",
+            "XBOX"
+        ]
+    },
+    {
+        "name": "Monster Hunter: World",
+        "game_type": "Co-op",
+        "genre": "Action RPG",
+        "max_players": 4,
+        "developer": "Capcom",
+        "release_year": 2018,
+        "description": "Join up to three friends to hunt massive creatures in lush ecosystems, crafting stronger gear with each victory.",
+        "image_path": "https://store-images.s-microsoft.com/image/apps.39718.70927287877690786.73b2d732-4978-4963-b3a2-c4c734a44274.72d48491-0e9c-45eb-90c0-2b55833546b9?q=90&w=480&h=270",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX"
+        ]
+    },
+    {
+        "name": "Marvel Rivals",
+        "description": "Marvel inspired 6v6 shooter game",
+        "developer": "Net Ease",
+        "game_type": "Multiplayer",
+        "genre": "Shooter",
+        "max_players": "60",
+        "platforms": [
+            "PC",
+            "Playstation",
+            "XBOX"
+        ],
+        "release_year": "2024",
+        "image_path": "https://d1lss44hh2trtw.cloudfront.net/assets/article/2025/03/11/marvel-rivals-rooftop_feature.jpg"
+    }
+]

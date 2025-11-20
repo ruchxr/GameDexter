@@ -1,0 +1,39 @@
+<nav class="navbar navbar-expand-lg" *ngIf="showNavbar">
+  <div class="container-fluid">
+    <i class="fas fa-gamepad fa-2x" style="color: #ff6600;margin-top:1px"></i>
+    <h1 class="navbar-brand" style="color: white; margin-left:13px;margin-top:5px">Game<span>Dexter</span></h1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <button class="nav-link" *ngFor="let category of categories; let i=index" (click)="selectButton(i)" [class.active]="selectedIndex == i">{{category.label}}</button>
+        <button class="view-rooms" (click)="goToRooms()">View Rooms</button>
+      </div>
+      <div class="navbar-nav authentication">
+        <div class="authenticated dropdown">
+          <button 
+            class="btn btn-secondary dropdown-toggle"
+            type="button"
+            (click)="toggleDropdown()"
+            aria-expanded="{{isDropdownOpen}}">
+            <img 
+              src="https://i.ibb.co/pp52ktP/user-icon.png" 
+              width="20" 
+              height="20" 
+              style="margin-right: 5px; border-radius: 50%;">
+            <p style="margin: 0px 8px 3px 5px;">{{username}}</p>
+          </button>
+        
+          <ul class="dropdown-menu" [class.show]="isDropdownOpen">
+            <li><a class="dropdown-item" href="/view_profile">View Profile</a></li>
+            <li><a class="dropdown-item" href="#">Settings</a></li>
+            <li><a class="dropdown-item" href="#">History</a></li>
+            <li><a class="dropdown-item" (click)="logout()">Logout</a></li>
+          </ul>
+        </div>        
+      </div>
+    </div>
+  </div>
+</nav>
+<router-outlet />

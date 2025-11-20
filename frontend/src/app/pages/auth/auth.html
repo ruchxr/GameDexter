@@ -1,0 +1,71 @@
+<div class="main-container">
+    <div class="authorization-container">
+        <div class="row">
+            <div class="col-4" style="display: flex; justify-content:end; align-items:center">
+                <i class="fas fa-gamepad fa-3x" style="color: #ff6600;"></i>
+            </div>
+            <div class="col-8" style="display: flex; align-items:center; justify-content:start">
+                <h1>Game<span>Dexter</span></h1>
+            </div>
+        </div>
+        <p style="color:rgb(193, 191, 191)">Your ultimate gaming companion</p>
+        <div class="authorization-card">
+            <div class="row" style="width: 100%;">
+                <div class="col-6">
+                    <div class="login-badge">
+                        <button (click)="clickLogin()" [ngClass]="{'active-Btn': loginDiv, 'inactive-Btn': !loginDiv}">Login</button>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="register-badge">
+                        <button (click)="clickRegister()" [ngClass]="{'active-Btn': !loginDiv, 'inactive-Btn': loginDiv}">Register</button>
+                    </div>
+                </div>
+            </div>
+            <div *ngIf="isRegistered" class="row" style="margin-top: 10px;display:flex;align-items:center;justify-content:center">
+                <div class="col-12" 
+                style="background-color: #0b3d0b; 
+                width: 90%;
+                height:30px;
+                display:flex;
+                align-items:center;
+                justify-content:center;
+                border: 1px solid #00b300;
+                color: #aef5ae;
+                border-radius:3px">
+                    <p style="font-size: small;margin: 0">User successfully registered. You can log in now!</p>
+                </div>
+            </div>
+            <div *ngIf="isLoggedIn" class="row" style="margin-top: 10px;display:flex;align-items:center;justify-content:center">
+                <div class="col-12" 
+                style="background-color: #0b3d0b; 
+                width: 90%;
+                height:30px;
+                display:flex;
+                align-items:center;
+                justify-content:center;
+                border: 1px solid #00b300;
+                color: #aef5ae;
+                border-radius:3px">
+                    <p style="font-size: small;margin: 0">Login successful. Taking you to home page.</p>
+                </div>
+            </div>
+            <div class="login-container" *ngIf="loginDiv">
+                <p style="width:100%;margin-bottom:4px;text-align:left;margin-left:10px;font-weight:500;font-size:small">Username</p>
+                <input type="text" [(ngModel)] = "loginData.username" placeholder="Username" required id="username" autocomplete="new-username">
+                <p style="margin-top:10px; margin-bottom:4px;text-align:left;margin-left:10px;font-weight:500;font-size:small">Password</p>
+                <input type="password" [(ngModel)]="loginData.password" required id="password" autocomplete="new-password">
+                <button class="button-login" (click)="loginUser()">Login</button>
+            </div>
+            <div class="login-container" *ngIf="!loginDiv">
+                <p style="width:100%;margin-bottom:4px;text-align:left;margin-left:10px;font-weight:500;font-size:small">Username</p>
+                <input type="text" [(ngModel)] = "registerData.username" placeholder="Username" required id="username" autocomplete="new-username">
+                <p style="width:100%;margin-bottom:4px;text-align:left;margin-left:10px;font-weight:500;font-size:small;margin-top:10px">Email</p>
+                <input type="text" [(ngModel)] = "registerData.email" placeholder="dexter@gamingdexter.com" required id="email" autocomplete="new-email">
+                <p style="margin-top:10px; margin-bottom:4px;text-align:left;margin-left:10px;font-weight:500;font-size:small">Password</p>
+                <input type="password" [(ngModel)]="registerData.password" required id="password" autocomplete="new-password">
+                <button class="button-login" (click)="registerUser()">Register</button>
+            </div>
+        </div>
+    </div>
+</div>
